@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="360pt" viewBox="0 0 828 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 828 360 
+L 828 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 155.9055 169.747826 
+L 307.7745 169.747826 
+Q 312.0525 169.747826 312.0525 166.533913 
+L 312.0525 132.787826 
+Q 312.0525 129.573913 307.7745 129.573913 
+L 155.9055 129.573913 
+Q 151.6275 129.573913 151.6275 132.787826 
+L 151.6275 166.533913 
+Q 151.6275 169.747826 155.9055 169.747826 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #eb6834; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 343.068 169.747826 
+L 537.717 169.747826 
+Q 541.995 169.747826 541.995 166.533913 
+L 541.995 132.787826 
+Q 541.995 129.573913 537.717 129.573913 
+L 343.068 129.573913 
+Q 338.79 129.573913 338.79 132.787826 
+L 338.79 166.533913 
+Q 338.79 169.747826 343.068 169.747826 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #8a8985; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 573.0105 169.747826 
+L 730.227 169.747826 
+Q 734.505 169.747826 734.505 166.533913 
+L 734.505 132.787826 
+Q 734.505 129.573913 730.227 129.573913 
+L 573.0105 129.573913 
+Q 568.7325 129.573913 568.7325 132.787826 
+L 568.7325 166.533913 
+Q 568.7325 169.747826 573.0105 169.747826 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #2a78d6; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 155.9055 225.991304 
+L 307.7745 225.991304 
+Q 312.0525 225.991304 312.0525 222.777391 
+L 312.0525 189.031304 
+Q 312.0525 185.817391 307.7745 185.817391 
+L 155.9055 185.817391 
+Q 151.6275 185.817391 151.6275 189.031304 
+L 151.6275 222.777391 
+Q 151.6275 225.991304 155.9055 225.991304 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #eb6834; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 343.068 225.991304 
+L 537.717 225.991304 
+Q 541.995 225.991304 541.995 222.777391 
+L 541.995 189.031304 
+Q 541.995 185.817391 537.717 185.817391 
+L 343.068 185.817391 
+Q 338.79 185.817391 338.79 189.031304 
+L 338.79 222.777391 
+Q 338.79 225.991304 343.068 225.991304 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #8a8985; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 573.0105 225.991304 
+L 730.227 225.991304 
+Q 734.505 225.991304 734.505 222.777391 
+L 734.505 189.031304 
+Q 734.505 185.817391 730.227 185.817391 
+L 573.0105 185.817391 
+Q 568.7325 185.817391 568.7325 189.031304 
+L 568.7325 222.777391 
+Q 568.7325 225.991304 573.0105 225.991304 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #2a78d6; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 155.9055 282.234783 
+L 307.7745 282.234783 
+Q 312.0525 282.234783 312.0525 279.02087 
+L 312.0525 245.274783 
+Q 312.0525 242.06087 307.7745 242.06087 
+L 155.9055 242.06087 
+Q 151.6275 242.06087 151.6275 245.274783 
+L 151.6275 279.02087 
+Q 151.6275 282.234783 155.9055 282.234783 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #eb6834; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 343.068 282.234783 
+L 537.717 282.234783 
+Q 541.995 282.234783 541.995 279.02087 
+L 541.995 245.274783 
+Q 541.995 242.06087 537.717 242.06087 
+L 343.068 242.06087 
+Q 338.79 242.06087 338.79 245.274783 
+L 338.79 279.02087 
+Q 338.79 282.234783 343.068 282.234783 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #8a8985; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 573.0105 282.234783 
+L 730.227 282.234783 
+Q 734.505 282.234783 734.505 279.02087 
+L 734.505 245.274783 
+Q 734.505 242.06087 730.227 242.06087 
+L 573.0105 242.06087 
+Q 568.7325 242.06087 568.7325 245.274783 
+L 568.7325 279.02087 
+Q 568.7325 282.234783 573.0105 282.234783 
+z
+" clip-path="url(#pfa7f2f9467)" style="fill: #fcfcfb; stroke: #2a78d6; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52514e" x="231.84" y="117.248208" transform="rotate(-0 231.84 117.248208)">Anomaly in the training curves</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52514e" x="440.3925" y="117.248208" transform="rotate(-0 440.3925 117.248208)">Cause</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52514e" x="651.61875" y="117.248208" transform="rotate(-0 651.61875 117.248208)">Fix</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="127.56375" y="152.128643" transform="rotate(-0 127.56375 152.128643)">Bug 1</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="231.84" y="151.869209" transform="rotate(-0 231.84 151.869209)">Reward magnitudes around 100</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(374.003516 146.768047)">An annualisation factor applied</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(384.548828 156.970372)">inside the per-step reward</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(618.420937 146.768047)">Factor removed</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(616.584805 156.970372)">commit def42b7</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 314.053243 149.66087 
+Q 325.420616 149.66087 335.110939 149.66087 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 331.110939 147.66087 
+L 335.110939 149.66087 
+L 331.110939 151.66087 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 543.995743 149.66087 
+Q 555.363116 149.66087 565.053439 149.66087 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 561.053439 147.66087 
+L 565.053439 149.66087 
+L 561.053439 151.66087 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="127.56375" y="208.372121" transform="rotate(-0 127.56375 208.372121)">Bug 2</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="231.84" y="208.112688" transform="rotate(-0 231.84 208.112688)">Positive reward after heavy losses</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(352.707695 203.011526)">Change in rolling Sharpe used as reward;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(352.221602 213.21385)">after a loss the denominator grows faster</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(597.805781 203.011526)">Per-step return as reward</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(618.148008 213.21385)">commit f1efc40</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 314.053243 205.904348 
+Q 325.420616 205.904348 335.110939 205.904348 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 331.110939 203.904348 
+L 335.110939 205.904348 
+L 331.110939 207.904348 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 543.995743 205.904348 
+Q 555.363116 205.904348 565.053439 205.904348 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 561.053439 203.904348 
+L 565.053439 205.904348 
+L 561.053439 207.904348 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="127.56375" y="264.6156" transform="rotate(-0 127.56375 264.6156)">Bug 3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="231.84" y="264.356166" transform="rotate(-0 231.84 264.356166)">Policy that never trades</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(355.272305 259.255004)">Per-step return swamped by fees at 50x</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(348.299648 269.457328)">leverage; peak not reset between episodes</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(603.823516 254.153842)">Reset clears the state;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(582.581484 264.356166)">reward only when a trade closes</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(574.936133 274.55849)">commit e8502ac, not yet re-verified</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 314.053243 262.147826 
+Q 325.420616 262.147826 335.110939 262.147826 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 331.110939 260.147826 
+L 335.110939 262.147826 
+L 331.110939 264.147826 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 543.995743 262.147826 
+Q 555.363116 262.147826 565.053439 262.147826 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 561.053439 260.147826 
+L 565.053439 262.147826 
+L 561.053439 264.147826 
+" style="fill: none; stroke: #8a8985; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0b0b0b" x="108.8475" y="54.326821" transform="rotate(-0 108.8475 54.326821)">Three reward bugs, in the order the debugging loop found them</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(108.8475 73.035125)">All three came in with or after one refactor of the trading environment (commit f470693). The earlier Optuna studies</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(108.8475 83.837586)">ran before that refactor, so they are not affected by these bugs.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #52514e" x="108.8475" y="316.469429" transform="rotate(-0 108.8475 316.469429)">Commit hashes as recorded in the quant-research bug log; that repository's history-map branch maps them to its published commits.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfa7f2f9467">
+   <rect x="103.5" y="43.2" width="641.7" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

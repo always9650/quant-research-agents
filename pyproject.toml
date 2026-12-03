@@ -1,0 +1,30 @@
+[project]
+name = "quant-research-agents"
+version = "0.1.0"
+description = "The AI agent organisation that ran the quant-research project: roles, review tiers, cost controls and the guard scripts behind them"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+llm = [
+    "anthropic>=2.12,<3",  # fallbacks, output_config and betas verified on 2.12
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP"]

@@ -1,0 +1,15 @@
+Documentation in this repository is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Hsuan
+
+Scope
+-----
+This license applies to the Markdown files (`.md`) and figures under `docs/`
+and `prompts/`, and to `README.md`.
+
+Source code is NOT covered by this license. All code (`.py`, `.sh`) and
+configuration files, wherever they live, are licensed under the MIT License;
+see `LICENSE`.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode

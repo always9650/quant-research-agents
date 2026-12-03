@@ -1,0 +1,19 @@
+{
+  "_note": "Synthetic replies for the offline demo, written to match the simulated trainer's numbers. They are not excerpts of real trial records. The simulated trainer's boundaries differ from the real ones in the protocol (here the policy still trades at learning rate 1e-5).",
+  "replies": [
+    {"diagnosis": "Baseline at learning_rate 1e-5: approx_kl_max 0.010 and clip_fraction_mean 0.12 are low, entropy_final 0.30 has not collapsed, explained_variance_final 0.45. Updates are small; the policy trades (120 trades) but learns slowly.",
+     "change": {"learning_rate": 0.0003}, "reason": "Test whether the learning rate is the bottleneck by moving one order of magnitude and a half up, to the library default 3e-4.", "stop": false},
+    {"diagnosis": "Trial 001 crashed: approx_kl_max 0.052 and clip_fraction_mean 0.204 (above 0.2), drawdown 1.0. At this leverage 3e-4 makes updates unstable. Entropy also fell to 0.20.",
+     "change": {"learning_rate": 0.0001, "clip_range": 0.15}, "reason": "Lower the learning rate and tighten the clip range so that the KL spikes stop.", "stop": false},
+    {"diagnosis": "Trial 001 crashed: approx_kl_max 0.052 and clip_fraction_mean 0.204 (above 0.2), drawdown 1.0. At this leverage 3e-4 makes updates unstable.",
+     "change": {"learning_rate": 0.0001}, "reason": "Back off to 1e-4, between the stable 1e-5 and the unstable 3e-4, changing only the learning rate.", "stop": false},
+    {"diagnosis": "Trial 002 kept: Sharpe 1.164 versus 0.549, KL 0.010 stable. explained_variance_final is still 0.45, so the value function is the weaker half.",
+     "change": {"vf_coef": 0.75}, "reason": "Raise the value-loss weight to see whether a better critic lifts the result (curve principle 2).", "stop": false},
+    {"diagnosis": "explained_variance_final rose to 0.575 from 0.45. Entropy 0.30 with 120 trades: exploration is adequate but on the low side of the known 0.01 boundary.",
+     "change": {"ent_coef": 0.015}, "reason": "Move the entropy coefficient a little above the no-trade boundary to test whether more exploration helps.", "stop": false},
+    {"diagnosis": "Learning rate 1e-4 is the best tested; 3e-4 crashed. The space between 1e-4 and 1e-5 is untested on the low side.",
+     "change": {"learning_rate": 0.00005}, "reason": "Check the low side of the learning-rate optimum, so the region is mapped in both directions.", "stop": false},
+    {"diagnosis": "No step in the last two improved on the baseline beyond the noise floor; the remaining regions have one test each.",
+     "change": {}, "reason": "Stop here and ask for a hold-out check of the current baseline with several seeds before exploring further.", "stop": true}
+  ]
+}

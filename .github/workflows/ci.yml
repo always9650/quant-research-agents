@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # The repository is mirrored from a self-hosted forge whose runner also reads .github/workflows.
+    # Run on GitHub only.
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - name: Tests
+        run: uv run pytest -q --cov=hooks --cov=patrol --cov=tiers --cov=hpo --cov-report=term-missing --cov-fail-under=89
+
+  llm-contract:
+    # The real Anthropic SDK against an in-process HTTP transport (no network, no key): checks that
+    # the SDK accepts every argument AnthropicModel passes. The test job skips it (no llm extra).
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - run: uv sync --locked --extra llm
+      - run: uv run pytest -q tests/hpo/test_sdk_contract.py
